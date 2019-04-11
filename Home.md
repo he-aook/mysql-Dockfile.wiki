@@ -1,4 +1,4 @@
-Welcome to the mysql-Dockfile wiki!
+
 FROM alpine:3.7
 LABEL MAINTAINER="h_find@163.com"
 COPY localtime /etc
