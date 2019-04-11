@@ -1,4 +1,6 @@
 
+***
+
 FROM alpine:3.7
 LABEL MAINTAINER="h_find@163.com"
 COPY localtime /etc
@@ -9,3 +11,4 @@ RUN baseurl="https://mirrors.ustc.edu.cn/alpine/v3.7" && \
     apk update && \
     apk upgrade && \
     apk add curl
+***
